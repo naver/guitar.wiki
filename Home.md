@@ -22,6 +22,9 @@
 ## Q&A
 * https://github.com/naver/guitar/issues
 
+## FAQ
+* https://github.com/naver/guitar/issues?utf8=%E2%9C%93&q=label%3ATip%20
+
 ## 프로젝트 참여방법
 * 프로젝트 참여방법
 
