@@ -17,9 +17,9 @@
 * 자세한 사용방법은 다운로드의 사용자설명서 자료를 참고하시기 바랍니다. 
 
 ## 다운로드
-* 
+* https://github.com/naver/guitar/releases
 ## Q&A
-* User group: https://groups.google.com/forum/#!forum/nbase-arc-user
+* https://github.com/naver/guitar/issues
 
 ## 프로젝트 참여방법
 * 프로젝트 참여방법
