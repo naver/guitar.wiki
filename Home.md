@@ -6,7 +6,7 @@
 * GUITAR 사용 예제 동영상 (PC Client + 아이폰앱 + 안드로이드앱 상호 연동) : http://www.youtube.com/watch?v=TKyB3DGH15g 
 
 ## 시스템 구조
-![Overview](/doc/system.png)
+![Overview](https://github.com/naver/guitar/blob/master/doc/system.png)
 
 ## 설치방법
 * 다운로드 폴더에서 최신 설치파일을 받아 설치합니다.  
@@ -18,6 +18,7 @@
 
 ## 다운로드
 * https://github.com/naver/guitar/releases
+
 ## Q&A
 * https://github.com/naver/guitar/issues
 
